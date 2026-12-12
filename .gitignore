@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# Databases, Caches & Large Data
+chroma_db/
+*.sqlite3
+*.db
+*.csv
+*.zip
+*.pdf
+*.h5
+*.pt
+
+# OS & Editors
+.DS_Store
+.idea/
+.vscode/
+.pytest_cache/
+.ruff_cache/
+.uv-cache/
+
+backtest_plots/
+bot_plots/
+*.ipynb
